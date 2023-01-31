@@ -16,7 +16,7 @@ These are filtered using the NLM classifiers to include topics not concerning th
 ## Non-EU
 ![image](https://user-images.githubusercontent.com/32543065/215893503-d8de06ab-e48b-4eae-a45c-8ed743bb9e5c.png)
 
-## Conclusions
+# Conclusions
 It's interesting to note that for this group of people/organisations there is overproportional resonance for joyously phrased tweets when communicating about the topic of political systems and EU-based subjects.
 
 Conversely, when commenting on political systems and non-EU subjects there is more resonance for tweets which are angry or show disgust.
