@@ -1,2 +1,2 @@
-<img width="723" alt="EU-Committees_EU_PolSystem" src="https://user-images.githubusercontent.com/32543065/215759868-78272e8e-3e05-4eaf-96ff-be8296a21901.png">
-<img width="723" alt="EU-Committees_nonEU_PolSystem" src="https://user-images.githubusercontent.com/32543065/215760210-0cf25304-3326-4dcb-9578-1a1db6a37eb0.png">
+<img width="723" alt="EU-Committees_EU_PolSystem" src="https://user-images.githubusercontent.com/32543065/215765511-57c363d3-5060-4bc6-8818-6f6fa10b8106.png">
+<img width="723" alt="EU-Committees_nonEU_PolSystem" src="https://user-images.githubusercontent.com/32543065/215765522-8e11a1ef-828c-4e2c-979a-84b1ca281324.png">
