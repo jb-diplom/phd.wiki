@@ -1,4 +1,4 @@
 # Misinformation Detection and Countermeasures
 
-This is the technical wiki for my PhD project for detection and countermeasures to misinformation in the EU
+This is the technical wiki for my PhD project for detection of and countermeasures to misinformation regarding the EU
 
