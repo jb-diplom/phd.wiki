@@ -23,3 +23,14 @@ Oh dear! There seems to be no benevolent humour or joyous emotions from UK MPs w
 ![image](https://user-images.githubusercontent.com/32543065/215888193-9334fa6a-8428-440c-802a-603f25c98251.png)
 ![image](https://user-images.githubusercontent.com/32543065/215888323-be49117b-a3cb-4148-b186-b30af8be41b3.png)
 
+# Humour in Tweets
+## EU Topics
+![image](https://user-images.githubusercontent.com/32543065/215889210-f8b22934-1cec-4805-9d75-5f8c1ebfdaf8.png)
+![image](https://user-images.githubusercontent.com/32543065/215889362-6967965a-a41f-4761-b40f-f4dffb52f451.png)
+![image](https://user-images.githubusercontent.com/32543065/215889814-abdeca1e-9d1d-4015-a3f1-ad1b3640801d.png)
+
+
+## Non-EU Topics
+![image](https://user-images.githubusercontent.com/32543065/215889085-4fbd2fbd-d678-45bf-a1af-ce393b3f3c27.png)
+![image](https://user-images.githubusercontent.com/32543065/215889469-ceae398a-5c4a-47b6-a2d2-625fb5a18c98.png)
+![image](https://user-images.githubusercontent.com/32543065/215889879-3aa51466-6a6d-4288-8d2d-84f7e1b7ecf7.png)
