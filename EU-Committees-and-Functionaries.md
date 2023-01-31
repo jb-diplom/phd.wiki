@@ -1,7 +1,7 @@
 Here is an example where EU-committees and functionaries have tweeted 42510 times. 
 These are filtered using the NLM classifiers to include only topics concerning the EU and the topic of political systems 
 
-## Emotion
+# Emotion
 ![image](https://user-images.githubusercontent.com/32543065/215892792-5744e91a-29f9-4902-a4d3-7fb33a621b63.png)
 
 Here is an example where EU-committees and functionaries have tweeted 42510 times. 
