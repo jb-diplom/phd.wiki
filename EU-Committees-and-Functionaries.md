@@ -18,10 +18,12 @@ These are filtered using the NLM classifiers to include topics not concerning th
 
 # Use of Humour
 ## EU Topics
-![image](https://user-images.githubusercontent.com/32543065/215894286-c24ad6d8-3a6b-4d56-bc03-64c8ac6e6019.png)
+![image](https://user-images.githubusercontent.com/32543065/215894552-de8aef38-f17e-4b0e-bd40-f7f30ee380ec.png)
+![image](https://user-images.githubusercontent.com/32543065/215894762-f12e5919-58e3-4804-a5fa-7c53c4faa432.png)
 
 ## Non-EU Topics
-![image](https://user-images.githubusercontent.com/32543065/215894225-33b785b0-14e5-43ac-8c17-c3ab99805e8b.png)
+![image](https://user-images.githubusercontent.com/32543065/215894629-462fd359-52ae-40e8-b03f-af0b79d0e76e.png)
+![image](https://user-images.githubusercontent.com/32543065/215894832-32e4bb19-dd10-48d5-b719-f0575fea6992.png)
 
 # Conclusions
 It's interesting to note that for this group of people/organisations there is overproportional resonance for joyously phrased tweets when communicating about the topic of political systems and EU-based subjects.
