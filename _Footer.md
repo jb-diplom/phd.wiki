@@ -1,1 +1,1 @@
-Janice Butler: European University Institute [(EUI)](https://www.eui.eu) <img width="49" alt="eui" src="https://user-images.githubusercontent.com/32543065/217047083-a5596b2e-06e2-45c6-a148-5afbca772bbd.png">
+<img width="25" height="14" alt="eui" src="https://user-images.githubusercontent.com/32543065/217047083-a5596b2e-06e2-45c6-a148-5afbca772bbd.png"> Janice Butler: European University Institute [(EUI)](https://www.eui.eu) 
