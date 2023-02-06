@@ -15,8 +15,9 @@
 
 # Humour in Tweets
 ## EU Topics
-![image](https://user-images.githubusercontent.com/32543065/217038173-a7679ae4-dcf0-4647-81b3-ce3daa95a589.png)
-![image](https://user-images.githubusercontent.com/32543065/217039071-d7dfce52-fe01-4ac7-9948-7666bb0c820f.png)
+| All Emotions            |  Only with Emotion Disgust |
+:-------------------------:|:-------------------------:
+![image](https://user-images.githubusercontent.com/32543065/217038173-a7679ae4-dcf0-4647-81b3-ce3daa95a589.png) | ![image](https://user-images.githubusercontent.com/32543065/217039071-d7dfce52-fe01-4ac7-9948-7666bb0c820f.png)
 
 ## Non-EU Topics
 ![image](https://user-images.githubusercontent.com/32543065/217038194-5bd3d2ea-5db5-4c11-abe6-3678f4dfd3a9.png)
